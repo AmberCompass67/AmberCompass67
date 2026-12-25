@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm AmberCompass67 🙌
 
-<!--
-**AmberCompass67/AmberCompass67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ship small, ship often. Open-source maintainer.
 
-Here are some ideas to get you started:
+> Hey all, I'm an iOS developer. Getting better at Rust. Enjoys writing Java & Kotlin. Native Serbian, fluent Hindi. Into cats and woodworking. 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Lua`
+- `Rust & Linux`
+- `Java & Kotlin`
+- `JavaScript & Node.js`
+- `Python, Go & Rust`
+- `TypeScript, React & Node.js`
+- ⚡ I name my servers after Greek gods.
+
+_Have a good one!_
